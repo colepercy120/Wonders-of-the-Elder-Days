@@ -67,6 +67,39 @@ wed.1 = { # integrate the southern provinces
 			}
 		}
 		
+		if = {
+			limit = { exists = character:tfw_santa_001 }
+			character:tfw_santa_001 = { ### Annahir, Father Christmas
+				add_trait = lifestyle_mage
+				add_trait_xp = {
+					trait = lifestyle_mage
+					value = 101
+				}
+			}
+		}
+
+		if = {
+			limit = { exists = character:tfw_lineofnixni_001 }
+			character:tfw_lineofnixni_001 = { ### Nixni, the Winter Queen
+				add_trait = lifestyle_mage
+				add_trait_xp = {
+					trait = lifestyle_mage
+					value = 101
+				}
+			}
+		}
+
+		if = {
+			limit = { exists = character:tfw_lineofadlantrim_mornaer_001 }
+			character:tfw_lineofadlantrim_mornaer_001 = { ### Talanthir
+				add_trait = lifestyle_mage
+				add_trait_xp = {
+					trait = lifestyle_mage
+					value = 101
+				}
+			}
+		}
+
 		### Level 2 Mages
 		
 		character:lineofradagast =  { 
@@ -127,6 +160,39 @@ wed.1 = { # integrate the southern provinces
 			}
 		}
 		
+		if = {
+			limit = { exists = character:tfw_lineoffeanor_003 }
+			character:tfw_lineoffeanor_003 = { ### Ethiriel, daughter of Maglor
+				add_trait = lifestyle_mage
+				add_trait_xp = {
+					trait = lifestyle_mage
+					value = 51
+				}
+			}
+		}
+
+		if = {
+			limit = { exists = character:tfw_lineoffeanor_001 }
+			character:tfw_lineoffeanor_001 = { ### Vorwen, ruler of Evermist
+				add_trait = lifestyle_mage
+				add_trait_xp = {
+					trait = lifestyle_mage
+					value = 51
+				}
+			}
+		}
+
+		if = {
+			limit = { exists = character:tfw_lineoflossidil_celethrim_004 }
+			character:tfw_lineoflossidil_celethrim_004 = { ### Aerlinn, ruler of the Aurora Isles
+				add_trait = lifestyle_mage
+				add_trait_xp = {
+					trait = lifestyle_mage
+					value = 51
+				}
+			}
+		}
+
 		### Level 1 mages
 		
 		title:d_arien.holder =  { 
