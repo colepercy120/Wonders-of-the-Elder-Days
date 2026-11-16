@@ -193,6 +193,17 @@ wed.1 = { # integrate the southern provinces
 			}
 		}
 
+		if = {
+			limit = { exists = character:tfw_lineoflossidil_celethrim_003 }
+			character:tfw_lineoflossidil_celethrim_003 = { ### Faerandir, ruler of Taurethon
+				add_trait = lifestyle_mage
+				add_trait_xp = {
+					trait = lifestyle_mage
+					value = 51
+				}
+			}
+		}
+
 		### Level 1 mages
 		
 		title:d_arien.holder =  { 
